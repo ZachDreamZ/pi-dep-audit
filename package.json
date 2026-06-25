@@ -1,0 +1,57 @@
+{
+  "name": "pi-dep-audit",
+  "version": "1.0.0",
+  "description": "Audit npm dependencies for vulnerabilities, outdated packages, and license compliance — integrated into pi.dev workflow",
+  "type": "module",
+  "license": "MIT",
+  "author": "ZachDreamZ",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZachDreamZ/pi-dep-audit"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "audit",
+    "dependencies",
+    "vulnerabilities",
+    "licenses",
+    "security"
+  ],
+  "files": [
+    "extensions",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.74.0",
+    "typebox": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.14",
+    "@earendil-works/pi-coding-agent": "^0.74.0",
+    "typebox": "^1.1.24",
+    "typescript": "^5.0.0"
+  }
+}
